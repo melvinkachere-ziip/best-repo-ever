@@ -1,4 +1,4 @@
 # best-repo-ever
-This is my first change
-And attempt at git hub
-Hurray
+This is my attempt at git hub
+Merry Christmas
+And a happy new year
